@@ -89,7 +89,6 @@
   .features { padding: 15px 20px 30px; border-top: none; }
   .instagram { border-top: none; }
   .local-area { padding-top: 50px; border-top: 1px solid var(--line); }
-  .local-area .features-grid { grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); }
   .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 24px; margin-top: 40px; }
   .feature-card { border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: #fff; text-align: left; }
   .feature-card .card-body { padding: 20px; }
@@ -236,6 +235,21 @@
 
         <div class="feature-card">
           <div class="card-gallery" data-gallery>
+            <img class="gallery-slide active" loading="lazy" src="images/local-kangarutha.jpg" alt="Turquoise water along the Kangarutha Track">
+            <img class="gallery-slide" loading="lazy" src="images/local-kangarutha2.jpg" alt="Walkers at a clifftop lookout on the Kangarutha Track">
+            <img class="gallery-slide" loading="lazy" src="images/local-kangarutha3.jpg" alt="Walkers among grass trees on the Kangarutha Track">
+            <img class="gallery-slide" loading="lazy" src="images/local-kangarutha4.jpg" alt="Pebble cove on the Kangarutha Track">
+            <button class="gallery-arrow prev" type="button" aria-label="Previous photo">&#10094;</button>
+            <button class="gallery-arrow next" type="button" aria-label="Next photo">&#10095;</button>
+            <div class="gallery-dots"></div>
+          </div>
+          <div class="card-body">
+            <h3>Kangarutha Track</h3>
+            <p>About 9km one way from Kianinny Bay to Wallagoot Gap through Bournda National Park: clifftop lookouts, hidden coves and swim stops. Walk a section or the lot.</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="card-gallery" data-gallery>
             <img class="gallery-slide active" loading="lazy" src="images/local-wallagoot.jpg" alt="Wallagoot Gap, a cove between two headlands">
             <img class="gallery-slide" loading="lazy" src="images/local-wallagoot2.jpg" alt="Timber stairs down to the beach at Wallagoot Gap">
             <button class="gallery-arrow prev" type="button" aria-label="Previous photo">&#10094;</button>
@@ -248,6 +262,22 @@
           </div>
         </div>
 
+        <div class="feature-card">
+          <div class="card-gallery" data-gallery>
+            <img class="gallery-slide active" loading="lazy" src="images/local-moonbay.jpg" alt="Moon Bay beach">
+            <img class="gallery-slide" loading="lazy" src="images/local-moonbay2.jpg" alt="Tree ferns on the walking track from Ford's Headland">
+            <img class="gallery-slide" loading="lazy" src="images/local-moonbay3.jpg" alt="Steps on the walking track down to Moon Bay">
+            <img class="gallery-slide" loading="lazy" src="images/local-moonbay4.jpg" alt="Rocks and surf at Moon Bay">
+            <img class="gallery-slide" loading="lazy" src="images/local-moonbay5.jpg" alt="Driftwood hut on the sand at Moon Bay">
+            <button class="gallery-arrow prev" type="button" aria-label="Previous photo">&#10094;</button>
+            <button class="gallery-arrow next" type="button" aria-label="Next photo">&#10095;</button>
+            <div class="gallery-dots"></div>
+          </div>
+          <div class="card-body">
+            <h3>Ford's Headland to Moon Bay</h3>
+            <p>Walk from Ford's Headland through tall gums and tree ferns down to Moon Bay, a quiet beach with rocks to explore and a driftwood hut on the sand.</p>
+          </div>
+        </div>
         <div class="feature-card">
           <div class="card-gallery" data-gallery>
             <img class="gallery-slide active" loading="lazy" src="images/local-bithry.jpg" alt="Tinnie on the sand at Bithry Inlet">
